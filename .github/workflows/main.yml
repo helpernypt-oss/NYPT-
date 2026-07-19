@@ -55,7 +55,7 @@ jobs:
       run: |
         buildozer -v android debug
       env:
-        # Prevents buildozer from hanging waiting for user interaction
+        
         APP_ANDROID_ACCEPT_SDK_LICENSE: "1"
 
     - name: Upload APK Artifact
